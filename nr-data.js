@@ -241,6 +241,7 @@ const CAPABILITY_CATEGORY = {
   /* Coatings & Treatments (Inc Heat Treatment) - 12 member-tags across 3 capabilities */
   'Coatings Paints Protection Processes & Systems': 'Coatings & Treatments (Inc Heat Treatment)', //  7
   'Surface coatings': 'Coatings & Treatments (Inc Heat Treatment)',       //  3
+  'Surface Finishing - Polishing, Grinding & Lapping': 'Coatings & Treatments (Inc Heat Treatment)', //  REVIEW: added 2 Nov for Ace Polishing. Mechanical finishing, not a coating, so Precision Machining is arguable - but a buyer chasing a surface finish spec looks under Treatments, and Precision Machining is about dimensional work. Confirm or move.
   'cladding': 'Coatings & Treatments (Inc Heat Treatment)',               //  2
 
   /* Enclosures - 3 member-tags across 2 capabilities */
