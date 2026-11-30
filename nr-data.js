@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════
-   NuclearReady — shared data layer
+   Network Nuclear — shared data layer
    Supabase config, the F4N taxonomy and the row mapper, in one
    place so the five pages cannot drift apart.
 

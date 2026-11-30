@@ -2,3 +2,7 @@
 *.bak-*
 Thumbs.db
 .DS_Store
+
+# Working material, not part of the site — large third-party PDFs
+WebPrints/
+old connect profiles/

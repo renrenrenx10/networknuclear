@@ -1,4 +1,4 @@
-# NuclearReady
+# Network Nuclear
 
 Public directory of companies on the Fit For Nuclear (F4N) programme, run by
 NucCol (Nuclear Collaboration Ltd). It serves two jobs: showcasing members, and

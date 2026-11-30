@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════
-   NuclearReady — shared brand stylesheet
+   Network Nuclear — shared brand stylesheet
    Tokens taken from the live nuccol.co.uk site (services.html),
    so the directory reads as part of the same site rather than
    a lookalike.
@@ -93,7 +93,7 @@ img { max-width: 100%; height: auto; display: block; }
   border-bottom: 1px solid var(--border);
 }
 .topbar-logo { display: flex; align-items: center; gap: 9px; text-decoration: none; }
-.topbar-logo img { height: 27px; width: auto; }
+.topbar-logo img { height: 34px; width: auto; }
 .topbar-title {
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 12px; font-weight: 600; letter-spacing: 0.08em;
